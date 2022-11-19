@@ -1,7 +1,7 @@
 # Bluetooth Audio Test Matrix
 Since bluetooth is infamously unreliable I'm putting together a few test results with various headphones. Please feel free to submit your own as it would greatly help to identify issues and fix them.
 
-| JELOS Device  | Bluetooth Device | Codec(s) | Issues |
+| JELOS Device  | Bluetooth Device | Codec(s) | Test Results |
 |:-------------:|:----------------:|:-----:|:-------|
 | RG353V        | Jaybird X3       | AAC   | Connects but does not play any audio.<br>Worked before JELOS 20221114. |
 | RG353V        | Sennheiser PXC 550-II | AAC, aptX | No issues. |
