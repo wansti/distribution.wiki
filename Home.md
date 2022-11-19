@@ -1,5 +1,5 @@
 # Bluetooth Audio Test Matrix
-
+Since bluetooth is infamously unreliable I'm putting together a few test results with various headphones. Please feel free to submit your own as it would greatly help to identify issues and fix them.
 
 | JELOS Device  | Bluetooth Device | Codec(s) | Issues |
 |:-------------:|:----------------:|:-----:|:-------|
