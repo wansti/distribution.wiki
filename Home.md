@@ -4,9 +4,14 @@ Since bluetooth is infamously unreliable I'm putting together a few test results
 | JELOS Device  | Bluetooth Device | Codec(s) | Test Results |
 |:-------------:|:----------------:|:-----:|:-------|
 | RG353V        | Jaybird X3       | AAC   | Connects but does not play any audio.<br>Worked before JELOS 20221114. |
+| RG351V (with dongle) | Jaybird X3       | AAC   | Connects but does not play any audio. |
 | RG353V        | Sennheiser PXC 550-II | AAC, aptX | No issues, connects and works fine. |
-| RG353V        | Sennheiser Momentum TW3 | aptX | Occasionally crashes the bluetooth daemon after exiting a game (reboot/reconnect required).<br>No audio issues. |
+| RG353V        | Sennheiser Momentum TW3 | aptX | Occasionally crashes the bluetooth daemon after exiting a game (reboot/reconnect required).
+| RG351V (with dongle) | Sennheiser Momentum TW3 | aptX | Occasional random disconnects that require a reboot to fix. More frequent than on RG353V. |<br>No audio issues. |
 | RG353V        | Sony WH-1000XM3 | LDAC | **Very** minor audio stutters with "mobile" (330kbps) and "standard" (660kbps) quality profiles. Best results achieved with "standard" and adaptive bit rate.<br>"High" (990kbps) quality profile has significant impact on emulator performance and is not recommended.<br>No connectivity issues. |
+| RG351V (with dongle) | Sony WH-1000XM3 | LDAC | Same as above. |
+
+
 
 ## How to pair your headset
 Use the pairing function from the "Controller & Bluetooth Settings" menu in Emulation Station. Once your headset is paired it will appear as an option in the "System Settings" -> "Audio Device" menu.
