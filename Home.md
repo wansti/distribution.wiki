@@ -6,7 +6,7 @@ Since bluetooth is infamously unreliable I'm putting together a few test results
 | RG353V        | 20221114 | Jaybird X3       | AAC   | Connects but does not play any audio.<br>Worked with previous JELOS version. |
 | RG351V (+dongle) | 20221114 | Jaybird X3       | AAC   | Connects but does not play any audio. |
 | RG353V        | 20221114 | Sennheiser PXC 550-II | AAC, aptX | No issues, connects and works fine. |
-| RG353V        | 20221114 | Sennheiser Momentum TW3 | aptX | Occasionally crashes the bluetooth daemon after exiting a game (reboot/reconnect required).<br>No audio issues.
+| RG353V        | 20221114 | Sennheiser Momentum TW3 | aptX | Occasionally crashes the bluetooth daemon after exiting a game (reboot/reconnect required). Can be fixed by updating bluez to version 5.66.<br>No audio issues.
 | RG351V (+dongle) | 20221114 | Sennheiser Momentum TW3 | aptX | Same as above (disconnects seem to happen more frequently). |
 | RG353V        | 20221114 | Sony WH-1000XM3 | LDAC | **Very** minor audio stutters with "mobile" (330kbps) and "standard" (660kbps) quality profiles. Best results achieved with "standard" and adaptive bit rate.<br>"High" (990kbps) quality profile has significant impact on emulator performance and is not recommended.<br>No connectivity issues. |
 | RG351V (+dongle) | 20221114 | Sony WH-1000XM3 | LDAC | Same as above. |
