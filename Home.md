@@ -20,8 +20,6 @@ If you run into issues playing audio from your headset you can try playing with 
 
 * Disconnects are not handled gracefully by JELOS at this point. If you disconnect your headset without first switching back to the default audio device, you won't get any audio until you reboot.
 
-* Occasional crashes of the bluetooth daemon after exiting a game (see above). This happens since the last stable release (20221114) for unknown reasons and only with one particular headset I tested.<br>**Workaround**: Reboot (or turn off bluetooth and turn it back on again), then reconnect the headset.
-
 * Does not work with the PCSX ReARMed32 Retroarch core for unknown reasons (no sound will play from this core).<br>**Workaround**: Use a different PSX core (e.g. PCSX ReARMed, SwanStation) when you want to play with a bluetooth headset.
 
 * Headset volume can't be controlled with the console's volume buttons (they will still be mapped to the default card).<br>**Workaround**: Use the headset's hardware controls.
